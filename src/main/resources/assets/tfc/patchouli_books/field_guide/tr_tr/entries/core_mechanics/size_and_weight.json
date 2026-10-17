@@ -6,30 +6,30 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Her eşyanın bir $(thing)Boyutu ⇲$() ve $(thing)Ağırlığı ⚖$() vardır. Bir eşyanın boyutu ve ağırlığı, farenizle üzerine geldiğinizde beliren $(thing)ipucu$() kutusunda gösterilir."
+      "text": "Her eşyanın bir $(thing)Boyutu ⇲$() ve $(thing)Ağırlığı ⚖$() vardır. Boyut ve ağırlık bilgisi, envanterdeyken eşyanın üzerinde imlecin tutulmasıyla beliren $(thing)bilgi çubuğunda$() gösterilir."
     },
     {
       "type": "patchouli:text",
-      "text": "Boyut, bir eşyanın hangi depolama bloklarına sığabileceğini belirler.$(br)$(li)$(thing)Çok Küçük$() eşyalar her şeye sığar.$(li)$(thing)Küçük$() eşyalar her şeye sığar.$(li)$(thing)Ufak$() eşyalar, $(l:food/decay#small_vessels)Küçük Kaplara$() sığabilen en büyük eşyalardır.$(li)$(thing)Normal$() eşyalar, $(l:food/decay#small_vessels)Büyük Kaplara$() sığabilen en büyük eşyalardır.",
+      "text": "Bir eşyanın hangi depolama bloklarına sığabileceğini o eşyanın boyutu belirler.$(br)$(li)$(thing)Minik$() eşyalar her yere sığar.$(li)$(thing)Çok Küçük$() eşyalar her yere sığar.$(li)$(thing)Küçük$() eşyalar $(l:food/decay#small_vessels)Küplere$() sığabilen eşyaların en büyükleridir.$(li)$(thing)Normal$() eşyalar $(l:food/decay#small_vessels)Büyük Küplere$() sığabilen eşyaların en büyükleridir.",
       "title": "Boyut ⇲"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(thing)Büyük$() eşyalar, Sandıklara sığabilen en büyük eşyalardır. $(l:getting_started/pit_kiln)Çukur Fırınlar$() dört tane alabilir.$(li)$(thing)Çok Büyük$() eşyalar Çukur Fırınlara tek başlarına yerleştirilir.$(li)$(thing)Devasa$() eşyalar hiçbir normal depolama birimine sığmaz. Ayrıca aşırı yüklenmeye de katkıda bulunurlar."
+      "text": "$(li)$(thing)Büyük$() eşyalar Sandıklara sığabilen eşyaların en büyükleridir. Bir $(l:getting_started/pit_kiln)Çukur Fırın$() dört tane büyük eşya alabilir.$(li)$(thing)Çok Büyük$() eşyalar bir Çukur Fırına tek başına yerleştirilir.$(li)$(thing)Devasa$() eşyalar normal kapların hiçbirine sığmaz. Ayrıca aşırı yüklenmeye neden olur."
     },
     {
       "type": "patchouli:text",
-      "text": "Ağırlık, eşyaların maksimum yığın boyutunu belirler.$(br)$(li)$(thing)Çok Hafif$(): 64$(li)$(thing)Hafif$(): 32$(li)$(thing)Orta$(): 16$(li)$(thing)Ağır$(): 4$(li)$(thing)Çok Ağır$(): 1$(br2)Çoğu eşya varsayılan olarak $(thing)Çok Hafif$() kategorisindedir. Bloklar genellikle $(thing)Orta$() ağırlıktadır.",
+      "text": "Bir eşyanın istiflenebileceği en yüksek miktarı o eşyanın ağırlığı belirler.$(br)$(li)$(thing)Çok Hafif$(): 64$(li)$(thing)Hafif$(): 32$(li)$(thing)Orta$(): 16$(li)$(thing)Ağır$(): 4$(li)$(thing)Çok Ağır$(): 1$(br2)Çoğu eşya varsayılan olarak $(thing)Çok Hafiftir$(). Bloklar genellikle $(thing)Orta$() ağırlıktadır.",
       "title": "Ağırlık ⚖"
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Aşırı Yüklenme$(), hem $(thing)Devasa$() hem de $(thing)Çok Ağır$() olan eşyaları taşıdığınızda gerçekleşir. Sadece bir tane $(thing)Devasa, Çok Ağır$() eşya taşımak yorulmanıza neden olur ve bu da yemeğinizin daha hızlı tükenmesine yol açar. İki veya daha fazlasını taşımak, hareketinizi çok yavaşlatan $(thing)Aşırı Yüklü$() durum etkisini verir."
+      "text": "Hem $(thing)Devasa ⇲$() hem $(thing)Çok Ağır ⚖$() olan bir eşya taşıdığında $(thing)Aşırı Yüklenme$() olur. $(thing)Devasa, Çok Ağır$() eşyalardan sadece bir tane taşımak bitkin düşmene neden olur ve yediğini daha hızlı yaktırır. İki veya daha fazlasını taşımak ise hareket etmeyi çok yavaşlatan $(thing)Aşırı Yüklenmiş$() etkisini verir."
     },
     {
       "type": "patchouli:text",
       "anchor": "overburdening",
-      "text": "Aşırı yüklenmeye dahil olan eşyalar arasında $(thing)Örsler$(), $(thing)Mühürlü Fıçılar$() ve $(thing)Potalar$() (içindekilerle birlikte) bulunur.$(br2)Not: $(l:food/animal_husbandry#horses)Atlar$() da aşırı yüklenebilir.",
+      "text": "Aşırı yüklenmeye sebep olan eşyalar arasında $(thing)Örs$(), $(thing)Kapalı Fıçı$() ve $(thing)Döküm Potası$() (içindekilerle birlikte) bulunur.$(br2)Not: $(l:food/animal_husbandry#horses)Atlar$() da aşırı yüklenebilir.",
       "title": "Aşırı Yüklenme"
     }
   ],

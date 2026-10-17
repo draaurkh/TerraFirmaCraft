@@ -1,57 +1,57 @@
 {
   "__comment__": "This file was automatically created by mcresources",
-  "name": "Storage",
+  "name": "Depolama",
   "category": "tfc:core_mechanics",
   "icon": "tfc:wood/chest/oak",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Your own inventory only holds so much, so there are many ways to keep items safe and organized, such as $(thing)Chests$() and $(thing)Crates$(), $(thing)Tool Racks$(), $(thing)Shelves$(), and $(thing)Baskets$().$(br2)Keep in mind that an item's $(l:core_mechanics/size_and_weight)Size ⇲$() limits which containers it will fit inside."
+      "text": "Kendi envanterinde tutabileceklerinin bir sınırı vardır. Eşyalarını düzenli ve güvende tutmanın birçok yolu bulunuyor: $(thing)Sandık$(), $(thing)Kasa$(), $(thing)Alet Askısı$(), $(thing)Raf$(), $(thing)Sepet$() vb.$(br2)Bir eşyanın sığabileceği kapların, o eşyanın $(l:core_mechanics/size_and_weight)Boyutu ⇲$() ile sınırlandığını unutmayın."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wood/chest/oak",
-      "text": "A $(thing)Chest$() is the most basic storage block, crafted from a single type of $(thing)Lumber$()."
+      "text": "$(thing)Sandık$() en basit depolama bloğudur ve tek çeşit $(thing)Keresteden$() üretilir."
     },
     {
       "type": "patchouli:text",
-      "text": "A $(thing)Chest$() has 18 slots. $(br2)Chests hold items up to $(thing)Large$() in size. $(thing)Very Large$() items, such as $(thing)Logs$(), are too big to fit and must be stored another way.",
-      "title": "Chests"
+      "text": "Bir $(thing)Sandıkta$() 18 yuva bulunur.$(br2)Sandıklara en fazla $(thing)Büyük$() boyutlu eşyalar sığar. $(thing)Kütük$() gibi $(thing)Çok Büyük$() eşyalar sandığa sığmayacağı için başka bir yöntemle depolanmalıdır.",
+      "title": "Sandık"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wood/trapped_chest/oak",
-      "text": "A $(thing)Trapped Chest$() stores items just like a normal chest, but emits a $(thing)Redstone$() signal while it is open."
+      "text": "$(thing)Tuzaklı Sandıklar$() aynı normal sandıklar gibi eşya depolar ancak açık olduğu süre boyunca $(thing)Redstone$() sinyali verir."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wood/crate/oak",
-      "text": "A $(thing)Crate$() stores a single type of item, but up to 36 stacks of it, in sizes up to $(thing)Large$()."
+      "text": "$(thing)Kasalar$() yalnızca tek türde ve en fazla $(thing)Büyük$() boyutlu eşyaları depolayabilir. Bulundurduğu eşyadan 36 istife kadar tutabilir."
     },
     {
       "type": "patchouli:text",
-      "text": "To insert items, use $(item)$(k:key.use)$() on the crate while holding them. With an empty hand, $(item)$(k:key.use)$() takes out a single stack, and if $(item)$(k:key.sneak)$() is held, it empties the whole crate at once.",
-      "title": "Crates"
+      "text": "Kasaya eşya yerleştirmek için elindeki eşyalarla kasa üzerine $(item)$(k:key.use)$() bas. Tek-tıklama yalnızca elindeki eşyaları yerleştirirken çift-tıklama, o eşya türünden envanterinde ne kadar varsa hepsini kasaya yerleştirir.$(br)Elin boş iken $(item)$(k:key.use)$() basmak kasadan bir istif kadar eşya çıkarır, eğer aynı zamanda $(item)$(k:key.sneak)$() basılı tutuluyorsa tüm kasayı tek seferde boşaltır.",
+      "title": "Kasa"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wood/tool_rack/oak",
-      "text": "A $(thing)Tool Rack$() is mounted on the side of a solid block. Place or take a tool with $(item)$(k:key.use)$(). Only items that can be used as tools may be placed on it."
+      "text": "$(thing)Alet Askısı$() katı bir bloğun yan tarafına takılır. Bir eşyayı asmak ya da geri almak için $(item)$(k:key.use)$() bas. Sadece alet olarak kullanılan eşyalar asılabilir."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wood/shelf/oak",
-      "text": "$(thing)Shelves$() can be attached to solid walls. Items, including jars, can be placed on top of them by using the item on the shelf or underneath."
+      "text": "$(thing)Raflar$() katı duvarlara takılır. Raflara eşya (kavanoz da dahil) yerleştirmek için eşyayı rafın üstünde veya altında $(thing)kullanman$() yeterlidir."
     },
     {
       "type": "patchouli:text",
-      "text": "For storing $(thing)food$() and slowing $(l:food/decay)decay$(), nothing use a $(thing)Vessel$(). See their chapters for details:$(br)$(li)$(l:food/decay#small_vessels)Small Vessels$()$(li)$(l:food/decay#large_vessels)Large Vessels$()",
-      "title": "Kaplar"
+      "text": "$(thing)Yiyecekleri$() depolamak ve $(l:food/decay)bozulmalarını$() yavaşlatmak için $(thing)Küplerden$() faydalanabilirsin. Detaylı bilgi için ilgili bölümleri incele:$(br)$(li)$(l:food/decay#small_vessels)Küp$()$(li)$(l:food/decay#large_vessels)Büyük Küp$()",
+      "title": "Küpler"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/basket",
-      "text": "$(thing)Baskets$() can hold 64 items inside them. Insert and extract by placing the item on the basket with $(item)$(k:key.use)$(). Larger items take up more space."
+      "text": "$(thing)Sepetler$() 64 adet eşya barındırabilir. Envanterdeyken sepetin üzerinde bir eşya ile $(item)$(k:key.use)$() basarak eşyayı sepete koyabilir, boş imleç ile tekrar basarak seçili eşyayı sepetten çıkarabilirsin. Daha büyük eşyalar sepette daha çok yer kaplar."
     }
   ],
   "read_by_default": true,

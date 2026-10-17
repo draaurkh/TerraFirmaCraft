@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Kandırdım! $(thing)Saman Yatak$() ilkel bir yataktır. Geceyi uyuyarak geçirmeni sağlayamaz ama yeniden doğma noktanı belirlemek için kullanılabilir. Bir saman yatak yapmak için iki tane $(thing)Saman Bloğunu$() yan yana yerleştir ve ardından bir $(thing)Ham Büyük Kürk$() ile sağ tıkla. Büyük kürk, $(thing)ayı$() ve $(thing)inek$() gibi büyük kara hayvanlarından düşer"
+      "text": "Kandırdım! $(thing)Saman Yatak$() ilkel bir yataktır. Geceyi uyuyarak geçirmeni sağlayamaz ama yeniden doğma noktanı belirlemek için kullanılabilir. Bir saman yatak yapmak için iki tane $(thing)Saman Bloğunu$() yan yana yerleştir ve ardından bir $(thing)Ham Büyük Kürk$() ile sağ-tıkla. Büyük kürk, $(thing)ayı$() ve $(thing)inek$() gibi büyük kara hayvanlarından düşer."
     },
     {
       "type": "patchouli:multiblock",
@@ -23,7 +23,7 @@
         }
       },
       "name": "Saman Yatak",
-      "text": "Hazırlanmış bir saman yatak.",
+      "text": "Hazırlanmış bir saman yatak",
       "enable_visualize": false
     }
   ],

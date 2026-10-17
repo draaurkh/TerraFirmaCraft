@@ -1,35 +1,35 @@
 {
   "__comment__": "This file was automatically created by mcresources",
-  "name": "Destek Kirişleri ve Çökmeler",
+  "name": "Destek Kirişi ve Göçük",
   "category": "tfc:core_mechanics",
   "icon": "tfc:wood/support/oak",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "TerraFirmaCraft'te ham kaya dengesizdir ve $(thing)Çökmeye$() meyillidir. $(thing)Ham Kaya$(), $(thing)Cevherler$(), $(thing)Düz$() ve $(thing)Sivri$() bloklar dahil olmak üzere birçok kaya bloğu, doğru koşullar altında başınıza düşebilir.$(br2)$(thing)Destek Kirişleri$(), çökmelerin meydana gelmesini önlemek için kullanılabilir.",
+      "text": "TerraFirmaCraft'ta ham kayalar sabit olmayıp $(thing)Göçmeye$() meyillidir. $(thing)Ham$(), $(thing)Cevher$(), $(thing)Düz$() veya $(thing)Çıkıntı$() olan birçok taş, uygun koşullar sağlanırsa kafana yağmaya başlayabilir.$(br2)Göçükleri engellemek için $(thing)Destek Kirişleri$() kullanılabilir.",
       "title": "Destek Kirişleri"
     },
     {
       "type": "patchouli:text",
-      "text": "Çökmeler, bir oyuncu $(thing)Desteklenmeyen Ham Kaya$() yakınındaki herhangi bir $(thing)Ham Kayayı kazdığında$() meydana gelebilir. Ancak bir kez çökme başladığında, daha önce $(thing)Desteklenmiş$() kaya bile çökmeye başlayabilir.$(br2)Mağara tavanındaki kaya $(thing)Doğal Olarak Desteklenmiştir$(). Altında çökebilir olmayan katı bir blok bulunan her türlü ham kaya da $(thing)Desteklenmiş$() sayılır. Alternatif olarak, $(thing)Destek Kirişleri$() geniş bir alanı aynı anda destekleyebilir."
+      "text": "Eğer bir oyuncu $(thing)Desteksiz bir Ham Taşın$() yakınındaki $(thing)herhangi bir Ham Taşı kazarsa$() göçük meydana gelebilir. Herhangi bir göçük anında, öncesinde $(thing)Desteklenmiş$() olan taşlar bile göçmeye başlayabilir.$(br2)Mağaraların tavanındaki taşlar $(thing)Doğal Olarak Desteklenmiştir$(). Göçme riski olmayan katı blokların üstündeki her türlü ham taş da $(thing)Desteklenmiş$() sayılır. Bunların dışında, $(thing)Destek Kirişleri$() geniş bir alana destek sağlar."
     },
     {
       "type": "patchouli:text",
-      "text": "Derecelendirilmiş $(l:the_world/ores_and_minerals)Cevher$() (fakir, normal veya zengin olabilen cevher) çöktüğünde kalitesi düşer. Zengin cevher normal, normal cevher fakir hale gelir ve fakir cevher ise kırık taşa dönüşür. Mineral cevherleri ise doğrudan kırık taşa dönüşür."
+      "text": "Dereceli $(l:the_world/ores_and_minerals)Cevherler$() (fakir, normal, zengin) göçtüğünde kaliteleri düşer. Zengin cevher normale, normal cevher fakire, fakir cevher ise kırık taşa dönüşür. Mineral cevherleri doğrudan kırık taşa dönüşür."
     },
     {
       "type": "patchouli:text",
-      "text": "Toprak, çimen, kil, çakıl, kırık taş ve kum da yerçekiminden etkilenir. Ancak, vanilla yerçekimi bloklarının aksine, bu bloklar yamaçlardan aşağı düşer ve etraflarında destekleyici bloklar olmadan üst üste birden fazla dizilemezler. $(l:metalworking/sluices)Cevher Yatakları$() da heyelan yapabilir ancak kaliteleri düşmez."
+      "text": "Toprak, çimen, kil, çakıl, kırık taş ve kum da yerçekiminden etkilenir. Ancak Vanilla yerçekimli blokların aksine bu bloklar, yokuşlardan aşağı kayar ve etraflarında destekleyici bloklar olmadan üst üste dizilemez. $(l:metalworking/sluices)Cevher Birikintileri$() de heyelanda kayar ancak kaliteleri düşmez."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wood/support/oak",
       "title": "Destek Kirişleri",
-      "text": "Başlamak için, $(thing)Destek Kirişleri$() bir $(thing)Testere$() ve herhangi bir tür $(thing)Kütük$() ile üretilebilir.$(br2)Bir bloğun üzerine bir $(thing)Destek Kirişi$() yerleştirmek, üç blok yüksekliğe kadar bir sütun oluşturur. Bunların dik durabilmesi için altlarında katı bir blok bulunmalıdır."
+      "text": "Başlangıç olarak bir $(thing)Testere$() ve her tür $(thing)Kütük$() ile $(thing)Destek Kirişleri$() üretilebilir.$(br2)Bir blok üzerine $(thing)Destek Kirişi$() yerleştirirsen üç bloğa kadar uzanan bir sütun oluşur. Sabitlenmesi için altında katı bir blok bulunmalıdır."
     },
     {
       "type": "tfc:multimultiblock",
-      "text": "Yukarıdaki şemada olduğu gibi, beş blok mesafedeki iki $(thing)Dikey$() kirişi birbirine bağlamak için aralarına $(thing)Yatay$() kirişler yerleştirilebilir.",
+      "text": "Yedi blok mesafe içindeki iki $(thing)Dikey$() kirişi birbirine bağlamak için aralarına $(thing)Yatay$() kirişler yerleştirilebilir.",
       "multiblocks": [
         {
           "pattern": [
@@ -225,11 +225,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Yalnızca $(thing)Yatay Destek Kirişleri$() yakındaki blokların $(thing)Desteklenmesini$() sağlar. Yatay bir destek kirişini merkez alan $(bold)9 x 5 x 9$() alan içindeki herhangi bir blok $(thing)Desteklenmiş$() kabul edilir.$(br2)Kaya, destek kirişleri tarafından desteklenmesinin yanı sıra, altında daha fazla kaya gibi katı bir blok bulunması sayesinde de desteklenebilir. Ancak, $(thing)Merdivenler$() ve $(thing)Levhalar$() gibi $(thing)Katı Olmayan Blokların$() ve $(thing)Pürüzsüz Taşın$() destekleyici olarak $(bold)sayılmadığını$() unutmamak önemlidir."
+      "text": "$(thing)Desteği$() yalnızca $(thing)Yatay Destek Kirişleri$() sağlar. Merkezinde yatay destek kirişi bulunan bir $(bold)9 x 5 x 9$() alandaki herhangi bir blok $(thing)Desteklenmiş$() kabul edilir.$(br2)Destek kirişlerinin yanı sıra yalnızca altında katı bir blok bulunması sayesinde de bir taş desteklenmiş sayılır. Ancak, $(thing)Merdiven$(), $(thing)Basamak$() ve $(thing)Düz Taş$() gibi $(thing)Katı Olmayan Blokların$() destekleyici olarak $(bold)sayılmadığını$() da bahsetmek gerekir."
     },
     {
       "type": "patchouli:text",
-      "text": "Son olarak, $(l:metalworking/chisel)Yontma$() işleminin, yakındaki bir çökmeye neden olma potansiyeli olan herhangi bir $(thing)Ham Kaya$() üzerinde yapıldığında, madencilik kadar kolay bir şekilde çökmelere yol açabileceğini bilmek önemlidir.$(br2)$(br2)Çocuklar unutmayın: güvenli madencilik yapın!",
+      "text": "Son olarak, desteklenmemiş bir $(thing)Ham Taşı$() $(l:metalworking/chisel)Yontma$() işleminin, kazma işleminde olduğu kadar kolay bir şekilde göçüklere yol açabileceğini de bilmek gerekir.$(br2)$(br2)Unutmayın çocuklar: Risk Alma, Önlem Al!",
       "title": "Yontma"
     }
   ],

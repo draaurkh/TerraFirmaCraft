@@ -6,46 +6,46 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "TerraFirmaCraft'te sadece açlığınızı değil, susuzluğunuzu da yönetmeniz gerekir. Açlık, vanilla ile benzer şekilde çalışır. Çoğu yiyecek, açlık barınızın yaklaşık beşte birini geri kazandırır. $(thing)Kındıra Kökleri$() gibi bazı yiyecekler biraz daha az geri kazandırabilir. Yiyecek yemek ayrıca, ne kadar tok olduğunuz olarak düşünülebilecek $(thing)Doygunluk$() değerini de geri kazandırır."
+      "text": "TerraFirmaCraft'ta açlığın yanı sıra susuzluğa da dikkat etmen gerekir.$(br2)Açlık, Vanilla'daki şekline benzer çalışır. Çoğu yiyecek açlık barının yaklaşık beşte birini geri kazandırır, $(thing)Saz Kökü$() gibi bazı yiyecekler ise biraz daha azını. Yiyecek tüketmek $(thing)Doygunluk$() değerini (tokluk derecesi) de geri kazandırır."
     },
     {
       "type": "patchouli:text",
-      "text": "Bazı yiyecekler çok doyurucudur, bu yüzden açlığınızın daha uzun süre düşmemesini sağlarlar; bazı yiyeceklerin ise etkisi kısa sürelidir.$(br2)Sadece normal oynanışla bile açlık kaybedersiniz. Koşmak, yüzmek veya $(l:core_mechanics/size_and_weight#overburdening)Aşırı Yüklü$() duruma düşmek gibi şeyler yaparsanız açlık daha hızlı tükenir. Bir yiyeceğin $(thing)Doygunluk$(), $(thing)Su$() ve $(thing)Besin Değerleri$() hakkındaki bilgilere, envanterinizde farenizi üzerine getirerek ulaşabilirsiniz. $(item)$(k:key.sneak)$() tuşunu kullanmak tam ipucunu gösterir."
+      "text": "Bazı yiyecekler oldukça doyurucudur ve açlık değerinin azalmaya başlamasını daha da geciktirir; bazılarında ise bu etki kısa sürelidir.$(br2)Sıradan bir oynanışta bile açlık kaybedersin. Eğer koşma, yüzme, $(l:core_mechanics/size_and_weight#overburdening)Aşırı Yüklenme$() gibi faaliyetlerde bulunursan açlığın daha hızlı tükenir. İmlecini envanterindeki bir yiyeceğin üzerinde tutarak $(thing)Doygunluk$(), $(thing)Su$() ve $(thing)Besin Değerleri$() hakkında bilgiye ulaşabilirsin. Detaylı bilgiyi görmek için $(item)$(k:key.sneak)$() kullan."
     },
     {
       "type": "patchouli:text",
-      "text": "Tüm yiyeceklerin bu bilgileri içeren bir ipucu kutusu vardır. İpucu, koruma yöntemleriyle uzatılabilecek olan yiyeceğin $(l:food/decay)Çürüme Tarihi$() bilgisini içerir. Bu bilgileri incelerken, her yiyeceğin besin değeri olmadığını fark etmek önemlidir. Örneğin, $(l:food/bread)Hamur$() bir yiyecektir ancak hiçbir Besin, Doygunluk veya Su değeri yoktur. Onu yemek pek bir işe yaramayacaktır."
+      "text": "Tüm yiyeceklerin bu bilgileri içeren bir bilgi çubuğu vardır. Bir yiyeceğin, saklama yöntemleriyle uzatılabilen $(l:food/decay)Bozulma Tarihi$() bilgisi bu bilgi çubuğunda mevcuttur. Bilgileri incelerken bazı yiyeceklerin besin değeri olmadığını bilmek gerekir. Örneğin $(l:food/bread)Hamur$() bir yiyecektir ancak herhangi bir Besin, Doygunluk ve Su değeri yoktur. Böyle yiyeceklerle beslenmek pek bir işe yaramayacaktır."
     },
     {
       "type": "patchouli:text",
-      "text": "Bir yiyecek ipucu kutusu şu şekilde görünebilir:$(br2)$(bold)Portakal$()$(br)  $(2)$(bold)Son kullanma tarihi: 11:59 6 Temmuz, 1004 (1 ay 1 gün içinde)$()$(br)  $(8)Besin Değeri:$(br)  - Doygunluk: %2$(br)  - Su: %10$(br)$(a)  - Meyve: 0.5"
+      "text": "Bir yiyeceğin bilgi çubuğu bu şekilde olabilir:$(br2)$(bold)Portakal$()$(br)  $(2)$(bold)Son tüketim: 11:59 Temmuz 6, 1004 (1 ay, 1 gün kaldı)$()$(br)  $(8)Besin Değerleri:$(br)  - Doygunluk: %2$(br)  - Su: %10$(br)$(a)  - Meyve: 0.5"
     },
     {
       "type": "patchouli:image",
       "images": [
         "tfc:textures/gui/book/gui/nutrition.png"
       ],
-      "text": "Her bir besin öğesinin seviyesini gösteren çubukların bulunduğu beslenme ekranı.",
+      "text": "Bu $(thing)Beslenme$() ekranında besin değeri seviyelerini gösteren histogram çizgileri bulunur.",
       "border": false
     },
     {
       "type": "patchouli:text",
       "anchor": "nutrients",
-      "text": "Tamamı yiyeceklerden elde edilebilen beş besin öğesi vardır: $(l)$(a)Meyve$()$(), $(l)$(2)Sebze$()$(), $(l)$(c)Protein$()$(), $(l)$(6)Tahıl$()$() ve $(l)$(5)Süt Ürünü$()$(). Tüm besin öğelerinden yüksek miktarda almak maksimum sağlığınızı artırırken, yetersiz beslenme sağlığınızı düşürür. Yiyecek yemek size besin değerlerini kazandırır. $(l:food/pot#soup)Çorba$() gibi öğünler, birden fazla besin öğesini tek bir öğünde birleştirir. Bu önemlidir, çünkü bir süre önce yediğiniz öğünler mevcut beslenme durumunuza dahil edilmez.",
-      "title": "Besin Öğeleri"
+      "text": "Tümü yiyeceklerden elde edilebilen beş adet besin ögesi vardır: $(l)$(a)Meyve$()$(), $(l)$(2)Sebze$()$(), $(l)$(c)Protein$()$(), $(l)$(6)Tahıl$()$(), $(l)$(5)Süt Ürünü$()$(). Azami sağlık tüm besin ögelerinden bol miktarda alınca artarken, yetersiz beslenince azalır. Bir yiyeceği tüketince, bulundurduğu besin ögelerini alırsın. $(l:food/pot#soup)Çorba$() gibi öğünler birden fazla besin ögesini tek bir öğünde birleştirir. Bir süre önce yediğin öğünler beslenmene dahil edilmediği için bu önemlidir.",
+      "title": "Besin Ögeleri"
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)$(a)Meyve$()$(): Meyve besin öğeleri çoğunlukla böğürtlen çalıları ve meyve ağaçları gibi $(l:the_world/wild_fruits)Meyve Veren Bitkiler$()'den elde edilir. Bunun önemli bir istisnası, besin değeri açısından meyve olan $(l:food/crops#pumpkin)Balkabakları$() ve $(l:food/crops#pumpkin)Kavunlardır$().$(br2)$(l)$(2)Sebze$()$(): Neredeyse her $(l:food/crops)Ekinde$() bulunur.$(br2)$(l)$(c)Protein$()$(): Protein, $(l:the_world/wild_animals)Hayvanların$() etinden elde edilebilir. Ayrıca hem protein hem de sebze besin öğeleri içeren $(l:food/crops#soybean)Soya Fasulyesinden$() de elde edilebilir."
+      "text": "$(l)$(a)Meyve$()$(): Çoğunlukla yemiş çalısı ve meyve ağacı gibi $(l:the_world/wild_fruits)Meyve Veren Bitkilerden$() elde edilir. İstisnai olarak $(l:food/crops#pumpkin)Bal Kabağı$() ve $(l:food/crops#melon)Karpuz$() meyve olsalar da farklı şekilde yetişirler.$(br2)$(l)$(2)Sebze$()$(): Neredeyse tüm $(l:food/crops)Ekinlerde$() bulunur.$(br2)$(l)$(c)Protein$()$(): $(l:the_world/wild_animals)Hayvanların$() etinden ya da ek olarak sebze besini de içeren $(l:food/crops#soybean)Soyadan$() elde edilebilir."
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)$(6)Tahıl$()$(): Tahıl, $(l:food/crops#barley)Arpa$() gibi tahıl ekinlerinde bulunur. Tahılın işlenmesi $(l:food/bread)Ekmek$() sayfasında anlatılmıştır. $(thing)Kındıra$() ve $(thing)Taro$() Kökleri de tahıldır.$(br2)$(l)$(5)Süt Ürünü$()$(): Tüm süt ürünleri, $(l:food/animal_husbandry#dairy_animals)Süt Veren Hayvanlardan$() elde edilen $(thing)Sütten$() gelir. Sütün işlenmesi ve içilmesi $(l:food/dairy)Süt Ürünleri$() sayfasında ele alınmıştır.$(br2)Dünyadaki tüm yiyecekler çürürse bir işe yaramaz. Bunu önlemek hakkında bilgi almak için $(l:food/decay)Koruma$() sayfasına bakın."
+      "text": "$(l)$(6)Tahıl$()$(): $(l:food/crops#barley)Arpa$() gibi tahıl ekinlerinde bulunur. Tahılın işlenmesi $(l:food/bread)Ekmek$() sayfasında anlatılmıştır. $(thing)Saz$() ve $(thing)Gölevez$() kökleri de tahıldır.$(br2)$(l)$(5)Süt Ürünü$()$(): Tüm süt ürünleri, $(l:food/animal_husbandry#dairy_animals)Süt Veren Hayvanlardan$() elde edilen $(thing)Sütten$() yapılır. Sütün işlenmesi ve içilmesi $(l:food/dairy)Süt Ürünleri$() sayfasında ele alınmıştır.$(br2)Dünyadaki yiyeceklerin hiçbiri, çürüdüğünde bir işe yaramaz. Bunu önlemek için $(l:food/decay)Saklama$() sayfasından bilgi alabilirsin."
     },
     {
       "type": "patchouli:text",
       "anchor": "thirst",
-      "text": "Susuzluk, vücudunuzdaki su seviyesidir. Açlıkla benzer bir oranda tükenir. Yüksek sıcaklıklarda veya yüksek açlık tüketimi gerektiren durumlarda susuzluğunuz daha hızlı azalır. Neyse ki, $(thing)Tatlı Su$() içmek susuzluğu giderir. Bu, bir su bloğu üzerinde $(item)$(k:key.use)$() tuşuna tıklayarak yapılabilir. Tuzlu su içmek susuzluk kaybetmenize neden olur ve hatta sizi daha da fazla tüketecek olan $(thing)Susuzluk$() etkisini verme ihtimali vardır.",
+      "text": "Susuzluk, vücudunda kalan su seviyesidir. Açlıkla benzer hızda tükenir. Yüksek sıcaklıklarda ve yüksek açlık tüketen durumlarda susuzluğun daha hızlı tükenir. Neyse ki $(thing)Tatlı Su$() içmek susuzluğu giderir. Bunu bir su bloğu üzerine $(item)$(k:key.use)$() ile tıklayarak yapabilirsin. Tuzlu su içmek su kaybetmene neden olur, hatta $(thing)Susuzluk$() etkisi verme ihtimali de vardır ki bu daha da çok susatır.",
       "title": "Susuzluk"
     },
     {
@@ -67,18 +67,18 @@
           "Y": "tfc:plant/cattail[part=lower,fluid=water]"
         }
       },
-      "name": "Su Güvenliği",
-      "text": "Tuzlu sudan kaçınmak için nehirlere, göllere ve $(thing)Kındıra$() gibi tatlı su bitkilerine bakın.",
+      "name": "Güvenilir Su",
+      "text": "İçilebilir suyu nehirlerde, göllerde ve $(thing)Saz$() gibi tatlı su bitkilerinin civarında ararsan tuzlu sudan kaçınabilirsin.",
       "enable_visualize": false
     },
     {
       "type": "tfc:knapping_recipe",
       "recipe": "tfc:knapping/ceramic/unfired_jug",
-      "text": "$(l:getting_started/pottery)Taş Yontma$() ve bir $(l:getting_started/pottery#jug)sürahi$() pişirme, suyu yanınızda taşımanın bir yoludur. Bir kova gibi $(item)$(k:key.use)$() ile doldurun. $(item)$(k:key.use)$() tuşunu basılı tutmak suyu içmenizi sağlar."
+      "text": "Yanında su taşımanın yollarından birisi, kilden $(l:getting_started/pottery)Şekillendirip$() pişirilerek elde edilen $(l:getting_started/pottery#jug)testidir$(). Kova gibi $(item)$(k:key.use)$() ile doldur. İçmek için ise $(item)$(k:key.use)$() basılı tut."
     },
     {
       "type": "patchouli:text",
-      "text": "Yiyecek veya suyun tamamen tükenmesi, hareketlerinizin ve madencilik hızınızın yavaşlamasına ve hasar almaya başlamanıza neden olur. Ölürseniz, beslenme durumunuz sıfırlanır."
+      "text": "Yiyecek veya suyun tamamen tükenmesi, hareket etme ve kazma kabiliyetlerinin yavaşlamasına ve dahası hasar almaya başlamana neden olur. Ölürsen beslenme durumun sıfırlanır."
     }
   ],
   "read_by_default": true,

@@ -16,7 +16,7 @@
       "type": "patchouli:text",
       "anchor": "small_vessels",
       "text": "Yiyecekleri saklamanın en kolay yollarından biri $(thing)Kap$() kullanmaktır. $(thing)Büyük Kaplar$(), dokuz eşyaya kadar depolayabilen bloklardır ve $(thing)mühürlendiklerinde$() içlerindeki eşyalar, kalan ömürlerini $(cfg:traitPreservedModifier) katına çıkaran $(5)$(bold)Korunmuş$() durumunu kazanırlar.$(br2)$(thing)Küçük Kaplar$(), dört eşyaya kadar depolayabilen ve içindekilere $(5)$(bold)Korunmuş$() durumunu uygulayan eşyalardır.",
-      "title": "Kaplar"
+      "title": "Küpler"
     },
     {
       "type": "patchouli:multiblock",

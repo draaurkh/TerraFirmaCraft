@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "anchor": "calendar",
-      "text": "TerraFirmaCraft'ta iklim ve zaman çok önemli faktörlerdir. $(thing)Takvim$() ile başlayalım.$(br2)İstediğiniz zaman $(item)$(k:key.inventory)$() tuşuna basıp takvim sekmesine tıklayarak takvimi görüntüleyebilirsiniz. Bu, $(thing)Mevsim$(), $(thing)Gün$() ve $(thing)Tarih$() bilgilerini gösterecektir."
+      "text": "TerraFirmaCraft'ta iklim ve zaman çok önemli etkenlerdir. $(thing)Takvim$() ile başlayalım.$(br2)Takvimi, $(item)$(k:key.inventory)$() tuşuna basıp takvim sekmesine tıklayarak görüntüleyebilirsin. Bu ekrandan $(thing)Mevsim$(), $(thing)Gün$() ve $(thing)Tarih$() bilgilerine ulaşılır."
     },
     {
       "type": "patchouli:image",
@@ -19,16 +19,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Mevsimler vardır ve hava durumu ile iklim bunlarla birlikte değişecektir! TerraFirmaCraft'ta her biri $(thing)Erken$(), $(thing)Orta$() ve $(thing)Geç$() aylara bölünmüş dört mevsim bulunur. Dört mevsim şunlardır:$(br)$(li)$(bold)İlkbahar$(): Mart - Mayıs$(li)$(bold)Yaz$(): Haziran - Ağustos$(li)$(bold)Sonbahar$(): Eylül - Kasım$(li)$(bold)Kış$(): Aralık - Şubat"
+      "text": "Mevsimler gelir geçer, hava durumu ile iklim de mevsimlere göre değişir! TerraFirmaCraft'ta her biri $(thing)Baş$(), $(thing)Orta$(), $(thing)Son$() aylara bölünmüş dört mevsim bulunur. Bu dört mevsim şunlardır:$(br)$(li)$(bold)İlkbahar$(): Mart - Mayıs$(li)$(bold)Yaz$(): Haziran - Ağustos$(li)$(bold)Sonbahar$(): Eylül - Kasım$(li)$(bold)Kış$(): Aralık - Şubat"
     },
     {
       "type": "patchouli:text",
-      "text": "Mevcut mevsim, bölgenin sıcaklığını, yağış miktarını (yağmur mu yoksa kar mı yağacağını ve ne kadar yağacağını) ve diğer şeyleri etkileyebilir. Takvim sekmesine dikkat edin, faydalı olacaktır!$(br2)Şimdi, iklime geçelim..."
+      "text": "Bulunduğun mevsim; bölgenin sıcaklığı, yağışı (türünü ve miktarını) gibi şeyleri etkiler. Takvim sekmesi kullanışlıdır, dikkatini çekeriz!$(br2)Şimdi de iklim..."
     },
     {
       "type": "patchouli:text",
       "anchor": "climate",
-      "text": "Ana envanter ekranındaki bir diğer sekme ise $(thing)İklim$() ekranıdır. Bu ekran, bulunduğunuz yer hakkında bilgiler gösterir.$(br2)Yukarıdan aşağıya doğru ekran; $(l:https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification)Yerel İklim$(), $(thing)Yıllık Ortalama Sıcaklık$(), mevcut sıcaklık, $(thing)Yıllık Ortalama Yağış$(), mevcut yağış, zirve yağış miktarı ve bu zirvenin gerçekleştiği mevsimi görüntüler.",
+      "text": "Ana envanter ekranındaki bir diğer sekme ise $(thing)İklim$() ekranıdır. Bulunduğun konum hakkında bilgiler bu ekranda gösterilir.$(br2)Yukarıdan aşağıya doğru $(l:https://tr.wikipedia.org/wiki/K%C3%B6ppen_iklim_s%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1)Yerel İklim$(), $(thing)Yıllık Ortalama Sıcaklık$(), şimdiki sıcaklık, $(thing)Yıllık Ortalama Yağış Miktarı$(), şimdiki yağış miktarı, zirve yağış miktarı ve bu zirvenin gerçekleştiği ay bilgileri görüntülenir.",
       "title": "İklim"
     },
     {
@@ -42,30 +42,30 @@
     {
       "type": "patchouli:text",
       "anchor": "temperature",
-      "text": "Temperature in TerraFirmaCraft is influenced by a number of factors:$(br)$(li)Firstly, the region, especially the latitude (Z coordinate) will play the largest role.$(li)Secondly, the elevation will influence the temperature - it will be coldest at the tops of mountains.$(li)Next, the current season will influence the temperature - it will be hottest during Summer, and coldest during Winter.$(li)Finally, the temperature can be different day to day as well as varying from hour to hour.",
+      "text": "TerraFirmaCraft'ta sıcaklık belli başlı bazı etkenlere göre değişkenlik gösterir:$(br)$(li)Bölge, özellikle de enlem (Z koordinatı) en büyük etkendir.$(li)Sonraki etken ise yükseltidir, dağların tepeleri en soğuk yerler olur.$(li)Daha sonra yazın sıcak, kışın soğuk olacak şekilde mevsim etkin olur.$(li)Son olarak da gün hatta saat bazında bile sıcaklık üzerinde değişiklik görülebilir.",
       "title": "Sıcaklık"
     },
     {
       "type": "patchouli:text",
-      "text": "Son satır, bahsedilen tüm bu faktörler dahil olmak üzere mevcut sıcaklığı gösterir.$(br2)Sıcaklık birçok şeyi etkileyebilir: ekinlerin ve bitkilerin büyüyüp büyümeyeceği, kar ve buzun oluşup oluşmayacağı veya eriyip erimeyeceği ve daha fazlası."
+      "text": "Sıcaklık birçok şeyi etkileyebilir: ekinlerin ve bitkilerin yetişebilmesi, kar ve buzun oluşabilmesi veya eriyebilmesi, ve daha birçoğu."
     },
     {
       "type": "patchouli:text",
       "anchor": "rainfall",
-      "text": "Yağış miktarı bir dizi faktörden etkilenir:$(br2)Bölge, özellikle boylam (X koordinatı) en büyük rolü oynar; genellikle başlangıç noktasının (spawn) doğusunda daha nemli iklimler görülür. Kıyıdan uzaklık da bir rol oynar; iç kısımlara gidildikçe iklimler daha kuraklaşır.",
+      "text": "Yağış miktarı birkaç etkene göre değişkenlik gösterir:$(br2)Bölge, özellikle de boylam (X koordinatı), en büyük etkendir ve başlangıç noktasının doğusuna doğru genellikle daha nemli iklimler görülür. Kıyıya uzaklık da bir etkendir ve iç kısımlara gidildikçe iklimler daha da kuraklaşır.",
       "title": "Yağış"
     },
     {
       "type": "patchouli:text",
-      "text": "Mevcut mevsim ve yerel iklim de yağış seviyelerini etkileyecektir. Bu etkiler aynı zamanda bölgeye göre belirlenir: batı kıyılarında genellikle kurak yazlar yaşanırken, büyük kıtaların doğu taraflarında şiddetli yaz musonları görülür. Kıtaların merkezleri ve okyanus adaları daha az mevsimsel değişkenliğe sahip olma eğilimindedir."
+      "text": "Mevsim ve iklim de yağış seviyesini etkiler. Batı kıyılarında genellikle kurak yazlar yaşanırken büyük kıtaların doğu taraflarında şiddetli yaz musonları görülür. Kıtaların merkezleri ve okyanusal adalar daha az mevsimsel değişkenliğe sahip olma eğilimindedir."
     },
     {
       "type": "patchouli:text",
-      "text": "Yıllık yağış miktarı milimetre (mm) cinsinden ölçülür ve 0mm ile 500mm arasında olabilir; ancak anlık yağış miktarı, mevsimselliğin yüksek olduğu iklimlerde 1000mm'ye ulaşabilir. Yağış, bir bölgede bulunan flora ve fauna türlerini ve ayrıca yağmur ile karın ne sıklıkla yağacağını etkiler.$(br)"
+      "text": "Yıllık yağış miktarı milimetre (mm) cinsinden ölçülür ve 0 mm ile 500 mm arasında olabilir. Anlık yağış miktarı ise yüksek mevsimsel değişikliklerin olduğu iklimlerde 1000 mm'ye kadar ulaşabilir. Yağış miktarı, bir bölgede bulunabilecek bitki ve hayvan türlerinin yanı sıra yağmur ve kar yağma sıklığını da etkiler.$(br)"
     },
     {
       "type": "patchouli:text",
-      "text": "Yağış miktarı, bir bölgede nelerin yetiştirilebileceğini etkilediği için de önemlidir. Yağış, belirli bir konumdaki toprağın ne kadar ıslak olduğunun kesin bir ölçüsü olan ve $(l:food/crops)Ekinler$(), $(l:the_world/wild_fruits#fruit_trees)Meyve Ağaçları$() ve $(l:the_world/wild_fruits#tall_bushes)Çilek Çalıları$() tarafından büyüyüp büyüyemeyeceklerini belirlemek için kullanılan $(l:food/hydration)Hidrasyon$() seviyesinin ana katkı sağlayıcılarından biridir."
+      "text": "Yağış miktarının önemlerinden biri de bir alanda nelerin yetişebileceğini etkilemesidir. $(l:food/hydration)Nem Oranı$() belirli bir toprağın ne kadar su içerdiğinin kesin bir ölçüsü olup ana etmenlerinden bir tanesi de yağış miktarıdır. $(l:food/crops)Ekinlerin$(), $(l:the_world/wild_fruits#fruit_trees)Meyve Ağaçlarının$() ve $(l:the_world/wild_fruits#tall_bushes)Yemiş Çalılarının$() büyüyüp büyüyemeyeceği, nem oranına bağlıdır."
     }
   ],
   "read_by_default": true,

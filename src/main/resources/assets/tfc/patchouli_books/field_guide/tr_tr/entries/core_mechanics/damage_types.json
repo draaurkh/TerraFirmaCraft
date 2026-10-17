@@ -6,31 +6,31 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)Fiziksel Hasar Türleri$(), oyuncular ve yaratıklar tarafından verilebilecek hasarın doğasını tanımlar. Üç türü vardır: $(thing)Delici$(), $(thing)Kesici$() ve $(thing)Ezici$(). Bazı varlıklar belirli hasar türlerine karşı direnç gösterebilir, bu da onları belirli yöntemlerle öldürmeyi zorlaştırır veya imkansız hale getirir."
+      "text": "$(thing)Fiziksel Hasar Türleri$() oyuncular ve canlılar tarafından verilebilecek hasarın doğasını tanımlar. Üç türü vardır: $(thing)Delme$(), $(thing)Kesme$() ve $(thing)Ezme$(). Bazı varlıklar belirli hasar türlerine karşı direnç gösterebilir, bu da onları bazı yöntemlerle öldürmeyi zorlaştırır ve hatta imkansız hale getirebilir."
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Delici$() hasar; $(thing)Bıçaklar$() gibi sivri uçlu silahlar, $(thing)Oklar$() ve $(thing)Ciritler$() gibi fırlatılabilir nesneler, $(thing)Örümcekler$() gibi dişli canavarlar ve $(l:the_world/flora#cacti)Kaktüsler$() tarafından verilir. $(thing)İskeletler$() delici hasara karşı bağışıktır ve $(thing)Zombiler$() buna karşı hafif bir zafiyete sahiptir.",
-      "title": "Delici"
+      "text": "$(thing)Bıçak$() gibi sivri uçlu silahlar, $(thing)Ok$() ve $(thing)Mızrak$() gibi fırlatılabilen silahlar, $(thing)Örümcek$() gibi sivri dişli canavarlar ve $(l:the_world/flora#cacti)Kaktüsler$() $(thing)Delme$() hasarı verir. $(thing)İskeletler$() delici hasardan zarar görmez. $(thing)Zombiler$() ise bu hasara karşı birazcık dayanıksızdır.",
+      "title": "Delme"
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Kesici$() hasar; $(thing)Baltalar$() ve $(thing)Kılıçlar$() gibi uzun keskin kenarlı silahların yanı sıra ayılar ve pumalar gibi büyük $(l:the_world/wild_animals#predators)Yırtıcılar$() tarafından verilir. $(thing)Creeperlar$() kesici hasara karşı savunmasızdır.",
-      "title": "Kesici"
+      "text": "$(thing)Balta$(), $(thing)Kılıç$() gibi kenarları uzun ve keskin olan silahlar; ayı, puma gibi büyük $(l:the_world/wild_animals#predators)Yırtıcılar$() $(thing)Kesme$() hasarı verir. $(thing)Creeperlar$() kesme hasarına karşı savunmasızdır.",
+      "title": "Kesme"
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Ezici$() hasar; $(thing)Çekiçler$() ve $(thing)Gürzler$() gibi küt silahlar tarafından verilir. $(thing)Zombiler$() ezici hasar verir ve buna karşı kısmen dirençlidir. $(thing)Creeperlar$() da bazı ezici hasarlara karşı direnç gösterir. $(thing)İskeletler$() ezici hasara karşı savunmasızdır.",
-      "title": "Ezici"
+      "text": "$(thing)Ezme$() hasarını $(thing)Çekiç$(), $(thing)Topuz$() gibi silahlar verir. $(thing)Zombiler$() ezme hasarı verir ve aynı zamanda bu hasar türüne karşı kısmen dirençlidir. $(thing)Creeperlar$() da ezme hasarına karşı biraz direnç gösterir lakin $(thing)İskeletler$() savunmasızdır.",
+      "title": "Ezme"
     },
     {
       "type": "patchouli:text",
       "anchor": "armor",
-      "text": "$(l:mechanics/armor)Zırh$(), kendine has hasar dirençlerine sahiptir. Bu dirençler zırhın kalitesine göre artar ancak aynı seviyedeki zırhlar arasında farklılık gösterebilir. Bronzlar arasında $(thing)Bizmut Bronzu$() zırh $(thing)Ezici$() hasara karşı en iyi direnci gösterirken, $(thing)Kara Bronz$() $(thing)Delici$() hasara karşı en iyisidir ve normal $(thing)Bronz$() her türlü hasara karşı orta derecede iyi bir performans sergiler."
+      "text": "$(l:mechanics/armor)Zırhların$() kendine has hasar koruması vardır. Zırhın kalitesi arttıkça hasar koruması da artar ancak aynı seviyedeki zırhlar arasında farklılıklar olabilir. Bronz türleri arasında $(thing)Bizmut Bronz$() zırh $(thing)Ezme$() hasarına karşı en iyi korumayı sağlarken $(thing)Kara Bronz$() zırh $(thing)Delme$() hasarına karşı en iyisidir. $(thing)Bronz$() zırh ise her türlü hasara karşı dengeli bir koruma sağlar."
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Renkli Çelik$() için $(thing)Mavi Çelik$() $(thing)Ezici$() hasara karşı daha dirençliyken, $(thing)Kızıl Çelik$() $(thing)Delici$() hasara karşı daha dirençlidir."
+      "text": "$(thing)Renkli Çelikler$() arasında $(thing)Gök Çelik$() zırh $(thing)Ezme$() hasarına karşı daha iyi bir koruma sağlarken $(thing)Kızıl Çelik$() zırh ise $(thing)Delme$() hasarına karşı daha iyi korur."
     }
   ],
   "read_by_default": true,
